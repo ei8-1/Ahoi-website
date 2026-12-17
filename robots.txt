@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ahoi-wellness-vercel.vercel.app/sitemap.xml

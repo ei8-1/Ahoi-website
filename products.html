@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Products | AHOi Wellness</title>
+<meta name="description" content="Choose wellness products and send your order to AHOi Wellness in one WhatsApp message. No checkout, no online payment.">
+<link rel="canonical" href="https://ahoi-wellness-vercel.vercel.app/products.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AHOi Wellness">
+<meta property="og:title" content="Products | AHOi Wellness">
+<meta property="og:description" content="Choose wellness products and send your order to AHOi Wellness in one WhatsApp message. No checkout, no online payment.">
+<meta property="og:url" content="https://ahoi-wellness-vercel.vercel.app/products.html">
+<meta property="og:image" content="https://ahoi-wellness-vercel.vercel.app/assets/img/og-logo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F5EFE9">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script>document.documentElement.classList.add("js");if(innerWidth<=1020)document.documentElement.classList.add("nav-compact")</script>
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f%5B%5D=gambetta@300,301,400,401&display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f%5B%5D=switzer@400,500,600&display=swap">
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/config.js" defer></script>
+<script src="assets/js/programs.js" defer></script>
+<script src="assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/ahoi-wordmark.svg" alt="AHOi Wellness, home" width="130" height="31"><span>Say hello to life</span></a>
+  <nav id="nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="programs.html">Services</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="products.html" aria-current="page">Products</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+  <div class="head-right">
+    <button type="button" class="bag" data-open-basket hidden>Order<b data-count>0</b><span class="sr"> items, open your order</span></button>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <a class="btn head-cta" href="programs.html#plan">Find your plan</a>
+  </div>
+</div></header>
+<main id="main">
+<div class="wrap page-top">
+  <span class="eyebrow">Products</span>
+  <h1>Choose here, order <em>on WhatsApp</em></h1>
+  <p class="lead">Select products and quantities, then send everything in one message. Your selection stays with you as you browse.</p>
+  <p class="notice"><strong>Sample range and prices, shown for layout only.</strong> Final products, pack sizes, prices and label claims are still to be confirmed by AHOi Wellness.</p>
+</div>
+<section class="wrap" aria-labelledby="range-h" style="padding-bottom:var(--space)">
+  <h2 id="range-h" class="sr">The range</h2>
+  <noscript><p class="notice">The product list needs JavaScript. <a href="contact.html">Contact us</a> to order.</p></noscript>
+  <div id="shop-tools" hidden>
+    <div class="tools">
+      <label class="field"><span>Search products</span><input id="q" type="search" autocomplete="off" placeholder="Try protein or fibre"></label>
+      <label class="field"><span>Sort by</span><select id="sort"><option value="featured">Featured</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option><option value="name">Name, A to Z</option></select></label>
+    </div>
+    <div class="chips" role="group" aria-label="Filter by need"><button type="button" data-cat="All" aria-pressed="true">All</button><button type="button" data-cat="Daily Essentials" aria-pressed="false">Daily Essentials</button><button type="button" data-cat="Recovery &amp; Sleep" aria-pressed="false">Recovery &amp; Sleep</button><button type="button" data-cat="Performance" aria-pressed="false">Performance</button><button type="button" data-cat="Gut Health" aria-pressed="false">Gut Health</button></div>
+  </div>
+  <ul class="products" id="catalogue-grid"></ul>
+  <p id="no-results" role="status" hidden>No products match your search.</p>
+  <p class="fine" style="margin-top:2.5rem">*Health supplements are not for medicinal use. If you are pregnant, nursing, taking medication or managing a health condition, please check with your doctor first.</p>
+</section>
+<section class="band forest" id="how-ordering-works" aria-labelledby="order-h"><div class="wrap">
+  <div class="sh"><div><span class="eyebrow">How ordering works</span><h2 id="order-h">No checkout, <em>just a message</em></h2></div></div>
+  <ol class="steps stagger">
+    <li><h3>Choose</h3><p>Pick a pack size and quantity, then add it to your order.</p></li>
+    <li><h3>Review</h3><p>Open your order to change quantities or remove items.</p></li>
+    <li><h3>Send</h3><p>“Order on WhatsApp” writes a message with each product, SKU and quantity. Add your city and send.</p></li>
+    <li><h3>We confirm</h3><p>Stock, price, delivery and payment are confirmed with you in the chat.</p></li>
+  </ol>
+</div></section>
+<section class="band"><div class="wrap split top">
+  <div><span class="eyebrow">Good to know</span><h2>Ordering <em>questions</em></h2></div>
+  <div class="faq"><details><summary>Why is there no online checkout?</summary><p>We keep ordering personal. Your product, pack size and quantity go to our team in a prefilled message, and we confirm availability, delivery and payment with you in the chat.</p></details><details><summary>Can supplements replace a balanced diet or medical treatment?</summary><p>No. Health supplements support a balanced diet and active lifestyle; they are not for medicinal use. If you are pregnant, nursing, taking medication or managing a health condition, please check with your doctor first.</p></details><details><summary>How long does delivery take?</summary><p>Your delivery timeline is confirmed with you in the WhatsApp chat.</p></details><details><summary>Do I need products to join a program?</summary><p>No. Products are entirely optional. Coaching focuses on food and habits first.</p></details></div>
+</div></section>
+<div class="order-bar" hidden><span><strong data-count>0</strong> in your order</span><button type="button" class="btn" data-open-basket>Review and send</button></div>
+</main>
+<footer class="site-foot"><div class="wrap">
+  <p class="foot-big">Say hello <em>to life.</em></p>
+  <div class="foot-grid">
+    <div><a class="brand" href="index.html"><img src="assets/ahoi-wordmark-light.svg" alt="AHOi Wellness, home" width="130" height="31"></a>
+      <p style="margin-top:1rem;max-width:22rem">Private nutrition, fat loss and wellbeing coaching. Online, for clients worldwide.</p>
+      <p><a class="link" href="contact.html" data-wa="Hello AHOi Wellness, I have a question.">Chat on WhatsApp</a></p></div>
+    <div><h2>Explore</h2><ul><li><a href="programs.html">Our services</a></li><li><a href="how-it-works.html">How it works</a></li><li><a href="products.html">Products</a></li><li><a href="about.html">About AHOi</a></li></ul></div>
+    <div><h2>Help</h2><ul><li><a href="contact.html">Contact</a></li><li><a href="about.html#faq">FAQ</a></li><li><a href="products.html#how-ordering-works">Ordering products</a></li></ul></div>
+    <div><h2>Legal</h2><ul><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms and ordering</a></li><li><a href="terms.html#disclaimer">Health disclaimer</a></li></ul></div>
+  </div>
+  <div class="foot-end">
+    <p>AHOi Wellness coaching works alongside, not instead of, medical care. *Health supplements are not for medicinal use and are not intended to diagnose, treat, cure or prevent any disease. <span class="todo">FSSAI licence number to be added</span></p>
+    <p>© <span data-year>2026</span> AHOi Wellness · Online coaching, worldwide</p>
+  </div>
+  <div class="ftr-pw"><a href="https://ei8.one" target="_blank" rel="noopener" aria-label="Powered by ei8"><span>Powered by</span><img src="assets/ei8-logo.png" width="388" height="86" loading="lazy" decoding="async" alt="ei8"></a></div>
+</div></footer>
+</body>
+</html>
